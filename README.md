@@ -4,7 +4,13 @@ An unofficial **test build** of [Osbornejmb's Silksong port](https://github.com/
 
 **Download:** [silksong.zip](https://github.com/MagicHorse-ui/silksong-sp-test/releases/download/test-h4/silksong.zip) (46.7 MB)
 
-**There are no game files in it.** You need your own Linux copy of the game, version **1.0.30000**. Steam now gives version 1.1, which this build has not been tested with.
+**There are no game files in it.** You need your own Linux copy of the game.
+
+**Needs 1.0.30000.** Steam's current 1.1 (new Unity version) isn't supported yet. Get 1.0.30000 in the Steam console:
+
+```
+download_depot 1030300 1030303 7921642076658611197
+```
 
 ## Install
 1. Unzip `silksong.zip` into your `ports` folder.
