@@ -2,7 +2,7 @@
 
 An unofficial **test build** of [Osbornejmb's Silksong port](https://github.com/Osbornejmb/silksong-port-r36s) (v0.1.0-alpha.6), changed for handhelds with 1 GB of memory, such as the Anbernic RG SP on Knulli.
 
-**Download:** [silksong.zip](https://github.com/MagicHorse-ui/silksong-sp-test/releases/download/test-sos1p/silksong.zip) (83.8 MB), sha256 `4ded890496b7a89a175a4e5b15fb329d73e09e881256dcd10f3a5455905820f4`
+**Download:** [silksong.zip](https://github.com/MagicHorse-ui/silksong-sp-test/releases/download/test-sos1q/silksong.zip) (83.8 MB), sha256 `b5c1ee5757d839b68433e87d3e2d4fd549ed243c1cb2a241f5833944da8e8a36`
 
 **There are no game files in it.** You need your own Linux copy of the game.
 
